@@ -1,3 +1,19 @@
+@font-face {
+  font-display: swap;
+  font-family: 'PT Serif';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/pt-serif-v19-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/playfair-display-v40-latin-500.woff2') format('woff2');
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -75,7 +91,7 @@ header {
 }
 
 #first-back {
-  background: url("../img/first-back.png") no-repeat center / cover;
+  background: url("../img/first-back.webp") no-repeat center / cover;
 }
 
 .first-sect {
@@ -149,7 +165,7 @@ header {
 }
 
 #two-back {
-  background: url("../img/back-two.png") no-repeat center / cover;
+  background: url("../img/back-two.webp") no-repeat center / cover;
 }
 
 .two-sect {
@@ -191,7 +207,7 @@ header {
 }
 
 #reviews {
-  background-image: url("../img/flowers-left.png"), url("../img/back-right.png");
+  background-image: url("../img/flowers-left.webp"), url("../img/back-right.webp");
   background-repeat: no-repeat, no-repeat;
   background-position: left bottom, center;
   background-size: 340px, cover;
@@ -293,7 +309,7 @@ header {
 }
 
 #order-back {
-  background: url("../img/footer-back.png") no-repeat center / cover;
+  background: url("../img/footer-back.webp") no-repeat center / cover;
 }
 
 .order-content {
@@ -444,3 +460,67 @@ header {
   font-weight: 400;
   margin: 0px;
 }
+
+.animate__animated {
+  animation-duration: 0.8s;
+  animation-fill-mode: both;
+}
+
+[data-animate] {
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.animate__fadeIn {
+  animation-name: fadeIn;
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-50px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+.animate__fadeInLeft {
+  animation-name: fadeInLeft;
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translate3d(50px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+.animate__fadeInRight {
+  animation-name: fadeInRight;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+.animate__fadeInUp {
+  animation-name: fadeInUp;
+}
+
